@@ -21,6 +21,10 @@ I'm passionate about building practical, reliable, and user-friendly software th
 
 - Kotlin, C++, C#, JavaScript, PHP
 
+- **Mobile Development**
+
+- Android Development, Flutter
+
 **Frontend Development**
 
 - HTML, CSS, JavaScript, React
