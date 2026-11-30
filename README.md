@@ -51,7 +51,6 @@ Visit my portfolio to explore my projects, features, and application screenshots
 ## 🌐 Portfolio & Contact
 
 - Portfolio: [osiosi44.github.io](https://osiosi44.github.io/)
-- GitHub: [@Osiosi44](https://github.com/Osiosi44)
 - Email: [osamasufian16@gmail.com](mailto:osamasufian16@gmail.com)
 
 ---
